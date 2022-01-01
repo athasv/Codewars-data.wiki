@@ -1,0 +1,1 @@
+Some answers to Codewars problems for different kyu, mainly the lower ones, like 8th etc..
